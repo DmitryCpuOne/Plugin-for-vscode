@@ -1,0 +1,42 @@
+{
+  "name": "export-selection-to-desktop",
+  "displayName": "Export Selection to Desktop",
+  "description": "Экспортирует выделенный текст в txt файл на рабочем столе",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:exportSelectionToDesktop.export"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "exportSelectionToDesktop.export",
+        "title": "Export Selection to Desktop",
+        "category": "Export"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "exportSelectionToDesktop.export",
+        "key": "ctrl+shift+e",
+        "mac": "cmd+shift+e"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.9.3"
+  }
+}
